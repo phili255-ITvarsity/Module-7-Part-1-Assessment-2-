@@ -2,13 +2,12 @@
 <html >
 <head>
     <link rel="stylesheet" type="text/css"  href="style.css">
-
 </head>
 <body>
     <table border="1">
         <tr>
             <td colspan="4">
-                <input type="text"  id="inputBox"  value="0">
+                <input type="text"  id="inputBox"  value="0"/>
             </td>
         </tr>
         <tr>
@@ -31,7 +30,6 @@
         </tr>
         <tr>
             <td class="digitButton" colspan="2" onclick="digitBtnpressed(0)">0</td>
-
             <td class="ACButton" onclick="btnACPressed()">AC</td>
             <td class="operatorButton" onclick="operatorBtnPressed('/')">/</td>
         </tr>
@@ -41,7 +39,7 @@
 
     </table>
         
-        <script>
+    <script>
 
             var newLine = true;
             let value1;
@@ -55,8 +53,7 @@
                 } else{
                     let currentValue = document.getElementById("inputBox").value;
                     document.getElementById("inputBox").value = currentValue + button;
-                }
-                
+                }                
             }
 
              function btnACPressed() {
@@ -90,8 +87,7 @@
 
                 case "x":
                 finalTotal = value1 * value2
-
-            
+           
             }
 
                 document.getElementById("inputBox").value = finalTotal;
@@ -99,9 +95,8 @@
                 value1 = 0;
                 newLine = true;
          }
-
         
-        </script>
+    </script>
      
 </body>
 </html>
